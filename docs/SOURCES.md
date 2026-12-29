@@ -52,9 +52,3 @@ Checked on **29 December 2026**. The app shows the same list. If a point could n
 - No universal official day-count was found for every accepted e-commerce return refund.
 - No company grievance contacts are stored.
 - The fetched RBI page text did not clearly state the card-not-present e-commerce day-count, so the app does not state one.
-- LocalCircles / Business Standard survey figures from the brief were not re-verified for this build and are not shown in the app.
-
-## Name check
-
-Working name: **Wapas Hisab** (वापस हिसाब).  
-Web and store search on 29 December 2026 did not find an obvious existing product with that name. Nearby names that are different products: PaisaWapas (cashback), Wapas.ai (institutional recovery), Hisab bill-split apps, Refund Watch.
