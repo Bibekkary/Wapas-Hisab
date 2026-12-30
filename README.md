@@ -8,7 +8,7 @@
 
 A private, offline-first web app for shoppers in India, in Hindi and English.
 
-[![CI](https://github.com/Bibekkary/Wapas-Hisab/actions/workflows/ci.yml/badge.svg)](https://github.com/Bibekkary/Wapas-Hisab/actions/workflows/ci.yml)
+[![CI](https://github.com/ishaanryu/Wapas-Hisab/actions/workflows/ci.yml/badge.svg)](https://github.com/ishaanryu/Wapas-Hisab/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
@@ -78,7 +78,7 @@ flowchart LR
 You need Node.js 24.15 or newer.
 
 ```bash
-git clone https://github.com/Bibekkary/Wapas-Hisab.git
+git clone https://github.com/ishaanryu/Wapas-Hisab.git
 cd Wapas-Hisab
 npm ci
 npm run dev
